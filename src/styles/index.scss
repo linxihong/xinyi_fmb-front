@@ -1,0 +1,180 @@
+@import './variables.module';
+@import './element-plus';
+@import './sidebar.scss';
+@import './nav-menu.scss';
+@import './page-common.scss';
+@import './table.scss';
+@import './overlay.scss';
+@import './theme.scss';
+
+//add new DxDataGrid style
+//表头背景色
+::v-deep .dx-header-row {
+  background-color: #d6e4fa;
+  box-shadow: inset 0 1px 3px #0003;
+}
+
+//表格线
+::v-deep .dx-datagrid-rowsview .dx-row {
+  border-top: 1px solid #dbd6d6;
+  border-bottom: 1px solid #d8d3d3;
+}
+
+::v-deep .dx-freespace-row {
+  height: 0px !important;
+}
+
+::v-deep .dx-editor-cell .dx-texteditor-input-container .dx-texteditor-input {
+  background: #f9f9d0;
+  font-size: 12px;
+  font-family: 'PingFangSC-Regular';
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  -moz-osx-font-smoothing: grayscale;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-family: Helvetica Neue, Helvetica, PingFang SC, Hiragino Sans GB,
+    Microsoft YaHei, Arial, sans-serif;
+  position: relative;
+}
+
+
+html {
+  height: 100%;
+  box-sizing: border-box;
+}
+
+#app {
+  height: 100%;
+  background-color: #040404;
+}
+
+*,
+*:before,
+*:after {
+  box-sizing: inherit;
+}
+
+a:focus,
+a:active {
+  outline: none;
+}
+
+a,
+a:focus,
+a:hover {
+  cursor: pointer;
+  color: inherit;
+  text-decoration: none;
+}
+
+div:focus {
+  outline: none;
+}
+
+.clearfix {
+  &:after {
+    visibility: hidden;
+    display: block;
+    font-size: 0;
+    content: ' ';
+    clear: both;
+    height: 0;
+  }
+}
+
+// reset
+html,
+body,
+ul,
+li,
+ol,
+dl,
+dd,
+dt,
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+form,
+fieldset,
+legend,
+figure,
+img {
+  margin: 0;
+  padding: 0;
+}
+
+fieldset,
+img {
+  border: 0;
+}
+
+img {
+  display: block;
+}
+
+address,
+caption,
+cite,
+code,
+dfn,
+th,
+var {
+  font-style: normal;
+  font-weight: normal;
+}
+
+ul,
+li,
+ol {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+}
+
+/*配置表头 popover*/
+.el-popover.config-table-wrap {
+  width: 160px;
+  padding: 0;
+}
+
+.el-drawer__header {
+  .el-drawer__title {
+    font-size: 0.1rem;
+  }
+}
+
+// 大屏适配媒体查询
+@media screen  and (min-width:3800) {
+  body {
+    .rectangular[data-v-c8162461] {
+      font-family: Verdana;
+      font-size: 3px;
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+      flex-wrap: wrap;
+      width: 100%;
+      box-sizing: border-box;
+  } 
+  .cammer_dialog_cls {
+    position: absolute;
+    left: 0;
+    top: -120px !important;
+    width: 100%;
+    font-size: 22px;
+    color: var(--table--bg);
+    background-color:transparent;
+    }
+}
+}

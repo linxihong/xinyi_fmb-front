@@ -1,0 +1,635 @@
+:root {
+  // 这里可以设置你自定义的颜色变量
+  // 这个是element主要按钮:active的颜色，当主题更改后此变量的值也随之更改
+  --el-color-primary-dark: #0067CC;
+  // element plus 2.1.0 禁用文本色值和正常文本色值无法区分问题
+  --el-text-color-disabled: #ccc;
+  --el-color-primary: #0067CC;
+  --el-font-size-base: 12px;
+  --el-border-color: #AAAAAA;
+  //--el-text-color-placeholder: #DCDEE0;
+  --el-border-color-lighter: #DCDCDC;
+  --el-text-color-primary: #333333;
+  --el-text-color-regular: #333333;
+  --el-color-danger: #D50201;
+}
+
+.el-message-box__status.el-message-box-icon--warning {
+  --el-messagebox-color: var(--messagebox-text-color);
+  color: var(--messagebox-text-color);
+}
+
+.el-message {
+  width: 400px;
+  height: 50px;
+  background-color: #ecf5ff;
+  /* 背景色 */
+  // color: #67c23a; /* 文字颜色 */
+  // border-color: #67c23a; /* 边框颜色 */
+}
+
+.el-message--info .el-message__content {
+  font-family: MicrosoftYaHei;
+  font-size: 14px;
+  color: #181818;
+  line-height: 20px;
+}
+
+.el-message.el-message--success {
+  background: #EDFFF8;
+  border: 1px solid rgba(0, 168, 112, 0.40);
+  border-radius: 4px;
+  border-radius: 4px;
+}
+
+.el-message.el-message--error {
+  background: #FFF1F2;
+  border: 1px solid rgba(198,0,12,0.40);
+  border-radius: 4px;
+  border-radius: 4px;
+}
+
+.el-message.el-message--warning {
+  background: #FFF8EA;
+  border: 1px solid rgba(243,162,0,0.40);
+  border-radius: 4px;
+  border-radius: 4px;
+}
+
+.el-message.el-message--info {
+  background: #EAF4FF;
+  border: 1px solid rgba(0, 103, 204, 0.40);
+  border-radius: 4px;
+  border-radius: 4px;
+}
+
+// 覆盖 element-plus 的样式
+.el-breadcrumb__inner,
+.el-breadcrumb__inner a {
+  font-weight: 400 !important;
+}
+
+.el-upload {
+  input[type='file'] {
+    display: none !important;
+  }
+}
+
+.el-upload__input {
+  display: none;
+}
+
+// dropdown
+.el-dropdown-menu {
+  a {
+    display: block;
+  }
+}
+
+// to fix el-date-picker css style
+.el-range-separator {
+  box-sizing: content-box;
+}
+
+// 选中行背景色值
+.el-table__body tr.current-row td {
+  background-color: var(--current-row-bg) !important;
+  box-shadow: var(--table-list-color);
+}
+
+.el-table__body tr:hover {
+  background-color: var(--table-bg-hover);
+}
+
+// card 的header统一高度
+.el-card__header {
+  height: 60px !important;
+}
+
+// 表格表头和表体未对齐
+.el-table__header col[name='gutter'] {
+  display: table-cell !important;
+}
+
+.el-input__inner::selection {
+  color: #fff;
+  background-color: var(--el-color-primary-dark);
+}
+
+// form
+.el-form-item {
+  margin-bottom: 10px;
+}
+
+.el-button+.el-button {
+  margin-left: 8px;
+}
+
+.el-popper.is-light {
+  background: var(--is-light-color);
+  border: none;
+}
+
+.el-drawer {
+  --el-drawer-bg-color: var(--is-light-bg);
+}
+
+.el-overlay .el-drawer .el-drawer__header {
+  background: var(--is-light-color) !important;
+  color: var(--txt-color) !important;
+}
+
+.el-radio__input.is-checked+.el-radio__label {
+  color: var(--radio-color);
+}
+
+.el-radio__input.is-checked .el-radio__inner {
+  background: var(--radio-bg);
+  border-color: var(--radio-color);
+}
+
+.el-select__wrapper.is-focused {
+  box-shadow: 0 0 0 1px var(--seclet-box-boder-color) inset !important;
+}
+.el-select__wrapper:hover{
+  box-shadow: 0 0 0 1px var(--seclet-box-boder-color) inset !important;
+}
+.el-select-dropdown__item {
+  color: var(--selcet-text);
+}
+
+
+.el-form--small.el-form--label-top .el-form-item .el-form-item__label {
+  color: #fff;
+}
+
+.el-form-item--small .el-form-item__label {
+  color: var(--txt-color) !important;
+  font-size: 12px;
+
+}
+
+.el-radio {
+  --el-radio-text-color: var(--radio-text-color);
+}
+
+.el-dropdown-menu {
+  background: var(--down--bg) !important;
+  // background: transparent;
+}
+
+.el-input__wrapper {
+  border-radius: var(--pagination-border-radius);
+  background-color: transparent;
+  box-shadow: 0 0 0 1px var(--pagination-border-color) inset;
+}
+
+.el-input__wrapper.is-focus {
+  box-shadow: 0 0 0 1px var(--seclet-box-boder-color) inset;
+}
+
+.el-input__wrapper:hover {
+  box-shadow: 0 0 0 1px var(--seclet-box-boder-color) inset;
+}
+
+.el-table {
+  --el-table-bg-color: transparent;
+  --el-table-border-color: transparent;
+  --el-table-text-color: #fff;
+  --el-table-row-hover-bg-color: #f5f7fa11 !important;
+}
+.el-table__body-wrapper{
+  margin-top: -1px;
+
+}
+.el-table .cell {
+  font-size: 12px;
+  // font-weight: bold;
+}
+
+.el-table .el-table__header-wrapper .el-table__header tr th.el-table__cell {
+  background-image: none !important;
+  color: var(--txt-color) !important;
+  line-height: 16px;
+  font-size: 12px;
+  font-weight: var(--table-cell-head-font-weight) !important;
+  background: var(--table-head-bg) !important;
+  box-shadow: var(--head-table-color);
+  // background-color: var(--default-color) !important;
+  border-right-color: var(--table-border-right-color);
+}
+
+.el-dropdown-menu__item {
+  // color: #ABABAB;
+  color: var(--prominent-txt-color) !important;
+}
+
+.el-table tr {
+  background-color: transparent;
+  height: var(--table--tr-height);
+}
+
+.el-tree {
+  background: transparent;
+  --el-tree-text-color: var(--prominent-txt-color);
+}
+
+.el-tree {
+  --el-tree-node-hover-bg-color: var(--tree-hover-bg-color);
+  --el-tree-node-hover-border-color: #04524E;
+  --el-tree-node-hover-text-color: #00CFBE;
+  // --el-button-hover-bg-color: rgba(4,82,78,0.32);
+}
+
+.el-tree .el-tree-node__content:hover {
+  color: var(--dropdown-menu__item-text);
+}
+
+.el-tree .custom-tree-node:hover {
+  color: var(--prominent-txt-color);
+}
+
+.pagination-container {
+  background: transparent !important;
+}
+
+.el-pagination__sizes,
+.el-pagination__total {
+  color: var(--txt-color) !important
+}
+
+.el-pagination__jump {
+  color: #fff;
+}
+
+.el-input__inner {
+  color: var(--txt-color) !important;
+}
+
+.el-pagination__goto {
+  color: var(--txt-color) !important;
+  ;
+}
+
+.el-table--enable-row-transition .el-table__body td.el-table__cell {
+  box-shadow: var(--table-cell-shadow);
+  border: var(--table-cell-border);
+}
+// .el-button{
+//   --el-button-border-color :var(--btn-boder-color) !important
+// }
+
+.el-button--primary.is-link,
+.el-button--primary.is-plain,
+.el-button--primary.is-text {
+  --el-button-text-color: var(--prominent-color) !important;
+  font-size: 12px;
+}
+
+.el-button--primary {
+  --el-button-bg-color: var(--btn-login-color);
+  --el-button-border-color: var(--btn-boder-color) !important;
+  --el-button-hover-text-color: var(--btn-seach-hover-color);
+  --el-button-hover-bg-color: var(--btn-seach-bg) --el-button-hover-border-color: var(--btn-seach-border-color);
+  border-radius: 0;
+  // color: var(--btn-seach-hover-color);
+  // border-color: var(--btn-seach-border-color);  
+  // background-color: var(--btn-seach-bg)
+}
+
+.el-button--small {
+  --el-button-bg-color: var(--button-bg-color) !important;
+  --el-button-text-color: #FFFFFF;
+  --el-button-hover-text-color: var(--button-hover-color) !important;
+  --el-button-hover-bg-color: var(--btn-seach-bg) --el-button-hover-border-color: var(--btn-seach-border-color);
+  --el-button-border-color: var(--btn-boder-color) !important;
+  // background: var(--button-bg-gradient);
+  // border-radius: 0;
+  // box-shadow: var(--button-bg-shadow);
+  border-radius: var(--button-border-radius);
+  font-size: 12px;
+
+}
+
+.el-button:hover {
+  background-color: var(--el-button-hover-bg-color);
+  border-color: var(--btn-seach-border-color);
+  color: var(--el-button-hover-text-color);
+  outline: none;
+}
+
+
+.el-table__body,
+.el-table__footer,
+.el-table__header {
+  border-collapse: collapse;
+  font-family: PingFangSC-Regular;
+  font-size: 12px;
+  font-weight: 400;
+  color: var(--prominent-txt-color) !important;
+}
+.el-table--scrollable-x .el-table__body-wrapper {
+  overflow-x: hidden;
+}
+.el-pagination .el-pager .number.is-active {
+  background-color: var(--pagination-color) !important;
+  // background-color: rgba(4,82,78,0.32) !important;
+  border-color: var(--pagination-border-color-ative) !important;
+}
+
+.el-pagination .btn-prev {
+  border-radius: var(--pagination-border-radius);
+  background: #fff !important;
+  // background: transparent !important;
+  border: 1px solid var(--pagination-border-color) !important;
+}
+
+.el-pagination .btn-next {
+  background: #fff !important;
+  // background: transparent !important;
+  border: 1px solid var(--pagination-border-color) !important;
+}
+
+.pagination-container .el-pagination .el-pager .number {
+  // background: transparent !important;
+  background-color: #fff;
+  border: 1px solid var(--pagination-border-color);
+}
+
+// .el-select__wrapper {
+//   background-color: transparent;
+//   border-radius: var(-pagination-border-radius) !important;
+//   position: relative;
+//   box-shadow: 0 0 0 1px #505050 inset
+// }
+.el-select--small .el-select__wrapper {
+  background-color: transparent;
+  border-radius: var(--pagination-border-radius);
+  position: relative;
+  box-shadow: 0 0 0 1px var(--input-border-color) inset
+}
+
+
+
+.el-select__placeholder {
+  color: var(--txt-color) !important;
+}
+
+.el-dropdown-menu__item {
+  color: #fff;
+}
+
+.el-checkbox__input.is-checked+.el-checkbox__label {
+  color: var(--swicth-bg-color);
+}
+
+.el-checkbox {
+  color: var(--swicth-bg-color);
+}
+
+.el-checkbox__input.is-checked .el-checkbox__inner {
+  background-color: var(--checkbox__inner-bg);
+  border-color: rgba(4, 82, 78, 1);
+}
+.el-checkbox__input.is-indeterminate .el-checkbox__inner{
+  background-color: var(--checkbox__inner-bg);
+  border-color: rgba(4, 82, 78, 1);
+}
+
+.el-table--striped .el-table__body tr.el-table__row--striped td.el-table__cell {
+  background: transparent;
+}
+
+.el-select-dropdown__item.is-hovering {
+  color: var(--dropdown__item-color);
+  font-weight: 500;
+  background-color: var(--seclet-down-color);
+  // .el-select .el-input.is-focus .el-input__inner{
+  //   border:1px solid red !important;
+  // }
+  
+}
+
+.el-select-dropdown__item.is-selected {
+  color: var(--seclet-active-color);
+}
+
+
+.el-dropdown-menu__item:not(.is-disabled):focus {
+  background-color: rgba(87, 93, 111, 0.20);
+  color: #fff
+}
+
+.el-select__wrapper.is-disabled {
+  background-color: transparent;
+  // box-shadow: 0 0 0 1px #505050 inset;
+  box-shadow: var(--box--color) !important;
+}
+
+.el-input.is-disabled .el-input__wrapper {
+  background-color: var(--is-disabled-color) !important;
+  box-shadow: 0 0 0 1px #505050 inset;
+  // border: 1px solid;
+}
+
+.el-popper__arrow:before {
+  background-color: rgba(87, 93, 111, 0.20) !important;
+  border: solid transparent !important;
+}
+.el-input-number__decrease,
+.el-input-number__increase {
+  background: transparent;
+  color: var(--txt-color);
+}
+
+.el-input {
+  --el-input-focus-border-color: #7e7e7ea0 !important;
+  // border: 1px solid #e4e7ed;
+}
+
+.el-date-picker {
+  --el-datepicker-text-color: #fff;
+  // --el-datepicker-off-text-color: var(--el-text-color-placeholder);
+  --el-datepicker-header-text-color: #fff;
+  // --el-datepicker-icon-color: var(--el-text-color-primary);
+  // --el-datepicker-border-color: var(--el-disabled-border-color);
+  // --el-datepicker-inner-border-color: var(--el-border-color-light);
+  // --el-datepicker-inrange-bg-color: var(--el-border-color-extra-light);
+  // --el-datepicker-inrange-hover-bg-color: var(--el-border-color-extra-light);
+  // --el-datepicker-active-color: var(--el-color-primary);
+  // --el-datepicker-hover-text-color: var(--el-color-primary);
+}
+
+.el-date-table td.in-range .el-date-table-cell{
+  background-color: #072b61;
+}
+
+.el-picker-panel__sidebar{
+  background-color: #0c0c0c;
+}
+.el-picker-panel__shortcut{
+  color: white;
+}
+
+.el-picker-panel {
+  background: var(--dialog-light-bg);
+  // border-radius: var(--el-border-radius-base);
+  color: var(--txt-color);
+  line-height: 30px;
+}
+
+.el-picker-panel__footer {
+  background-color: var(--dialog-light-bg);
+  // border-top: 1px solid var(--el-datepicker-inner-border-color);
+  border-top: 1px solid;
+  font-size: 0;
+  padding: 4px 12px;
+  position: relative;
+  text-align: right;
+
+  .el-button.is-text {
+    color: var(--txt-color);
+  }
+
+  .el-button.is-text:not(.is-disabled):hover {
+    color: var(--timeSeclet-text-color) !important;
+  }
+}
+
+.el-date-picker__header-label {
+  color: var(--date-picker-title-color) !important;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: var(--date-picker-title-weight);
+  line-height: 22px;
+  padding: 0 5px;
+  text-align: center;
+}
+
+.el-picker-panel__icon-btn {
+  background: transparent;
+  border: 0;
+  color: #ccc;
+  cursor: pointer;
+  font-size: 12px;
+  margin-top: 8px;
+  outline: none;
+}
+
+
+.el-dialog {
+  --el-dialog-width: 50%;
+  // --el-dialog-height: 15vh;
+  --el-dialog-margin-top: 15vh;
+  // --el-dialog__title
+  // --el-dialog-bg-color: var(--dialog--bg) !important;
+  --el-dialog-box-shadow: var(--el-box-shadow);
+  --el-dialog-title-font-size: var(--el-font-size-large);
+  --el-dialog-content-font-size: 12px;
+  --el-dialog-font-line-height: var(--el-font-line-height-primary);
+  --el-dialog-padding-primary: 16px;
+  --el-dialog-border-radius: var(--el-border-radius-small);
+  position: relative;
+  margin: var(--el-dialog-margin-top, 15vh) auto 50px;
+  // background: var(--el-dialog-bg-color);
+  border-radius: var(--el-dialog-border-radius);
+  box-shadow: var(--el-dialog-box-shadow);
+  box-sizing: border-box;
+  // padding: var(--el-dialog-padding-primary);
+  padding: var(--dialog-padding);
+  width: var(--el-dialog-width, 50%);
+  overflow-wrap: break-word;
+}
+
+.el-dialog__title {
+  font-family: MicrosoftYaHei-Bold;
+  font-size: 12px;
+  color: var(--txt-color) !important;
+  font-weight: 700;
+}
+
+
+.el-dialog__body {
+  height: 100% !important;
+  padding: var(--dialog-div-padding);
+}
+
+.el-dialog__header {
+  padding: var(--dialog--header-padding);
+  height: var(--dialog--header-height);
+  // padding-bottom: var(--el-dialog-padding-primary);
+  margin-bottom: var(--dialog--header-bottom);
+  background-color: var(--dialog--header-bg);
+  // opacity: var(--cammer-dialog-head-opacity);
+}
+
+.el-dialog__footer {
+  text-align: center;
+}
+
+.el-message-box {
+  --el-messagebox-title-color: var(--el-text-color-primary);
+  --el-messagebox-width: 420px;
+  --el-messagebox-border-radius: 4px;
+  --el-messagebox-box-shadow: var(--el-box-shadow);
+  --el-messagebox-font-size: var(--el-font-size-large);
+  --el-messagebox-content-font-size: var(--el-font-size-base);
+  --el-messagebox-content-color: var(--txt-color);
+  --el-messagebox-error-font-size: 12px;
+  --el-messagebox-padding-primary: 12px;
+  --el-messagebox-font-line-height: var(--el-font-line-height-primary);
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+  background-color: var(--dialog-light-bg);
+  border-radius: var(--el-messagebox-border-radius);
+  box-shadow: var(--el-messagebox-box-shadow);
+  box-sizing: border-box;
+  display: inline-block;
+  font-size: var(--el-messagebox-font-size);
+  max-width: var(--el-messagebox-width);
+  overflow: hidden;
+  overflow-wrap: break-word;
+  padding: var(--el-messagebox-padding-primary);
+  position: relative;
+  text-align: left;
+  vertical-align: middle;
+  width: 100%;
+}
+
+.el-message-box__title {
+  color: var(--txt-color);
+  font-size: 12px;
+  font-weight: var(--message-box-title-weight);
+  line-height: var(--el-messagebox-font-line-height);
+}
+
+.el-select {
+  --el-select-border-color-hover: var(--el-border-color-hover);
+  --el-select-disabled-color: var(--el-disabled-text-color);
+  --el-select-disabled-border: var(--el-disabled-border-color);
+  --el-select-font-size: var(--el-font-size-base);
+  --el-select-close-hover-color: var(--el-text-color-secondary);
+  --el-select-input-color: var(--el-text-color-placeholder);
+  --el-select-multiple-input-color: var(--select-text-color);
+  --el-select-input-focus-border-color: var(--el-color-primary);
+  --el-select-input-font-size: 12px;
+  --el-select-width: 100%;
+}
+
+.el-tooltip__trigger {
+  .el-select__suffix {
+    position: absolute;
+    right: -6px;
+    width: 30px;
+    height: 24px;
+    border-left: var(--selcet--border-left);
+  }
+
+  .el-select__caret {
+    left: 3px;
+  }
+}
+
+.el-row {
+  margin-left: 3px;
+}

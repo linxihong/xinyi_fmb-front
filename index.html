@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" href="/favicon.ico" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0, user-scalable=no" />
+    <meta name="viewport" content="width=devicewidth, initialscale=1" />
+
+    <title>ziMCS</title>
+  </head>
+
+  <body>
+    <div id="app"></div>
+    <!-- 海康api js -->
+    <script src="/jquery-1.12.4.min.js"></script>
+    <script src="/jsencrypt.min.js"></script>
+    <script src="/web-control_1.2.5.min.js"></script>
+    <script type="module" src="/src/main.ts"></script>
+
+    <script>
+      // 禁止(ctrl 和 + || -)缩放
+      function prohibitScaling() {
+  const keyCodeMap = {
+    61: true,   // +
+    107: true,  // 数字键盘 +
+    109: true,  // 数字键盘 -
+    173: true,  // 火狐 -
+    187: true,  // +
+    189: true   // -
+  };
+
+  // 禁止 Ctrl + +/- 缩放
+  document.addEventListener('keydown', function (e) {
+    const ctrlKey = e.ctrlKey || e.metaKey;
+    if (ctrlKey && keyCodeMap[e.keyCode]) {
+      e.preventDefault();
+    }
+  });
+
+  // 禁止鼠标滚轮缩放
+  document.body.addEventListener('wheel', (e) => {
+    if (e.ctrlKey && e.deltaY !== 0) {
+      e.preventDefault();
+    }
+  }, { passive: false });
+  
+}
+
+prohibitScaling();
+  </script>
+  </body>
+
+
+
+</html>

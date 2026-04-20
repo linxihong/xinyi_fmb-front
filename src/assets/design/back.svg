@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="24px" height="24px" viewBox="0 0 24 24" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 60.1 (88133) - https://sketch.com -->
+    <title>back</title>
+    <desc>Created with Sketch.</desc>
+    <g id="富芯" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="切图" transform="translate(-88.000000, -105.000000)">
+            <g id="编组-43" transform="translate(88.000000, 105.000000)">
+                <g id="编组-6">
+                    <rect id="矩形" stroke="#E2E8F6" stroke-width="0.75" fill="#FFFFFF" x="0.375" y="0.375" width="23.25" height="23.25" rx="11.625"></rect>
+                    <g id="icon/14px/返回" transform="translate(6.750000, 6.750000)">
+                        <g>
+                            <rect id="矩形" fill="#D8D8D8" opacity="0" x="0" y="0" width="10.5" height="10.5"></rect>
+                            <path d="M7.30495506,1.6295046 C7.58358525,1.32301138 7.56099781,0.848675139 7.2545046,0.570044945 C6.94801138,0.291414751 6.47367514,0.314002191 6.19504494,0.620495405 L2.44504494,4.7454954 C2.18498502,5.03156132 2.18498502,5.46843868 2.44504494,5.7545046 L6.19504494,9.8795046 C6.47367514,10.1859978 6.94801138,10.2085852 7.2545046,9.92995506 C7.56099781,9.65132486 7.58358525,9.17698862 7.30495506,8.8704954 L4.0135956,5.25 L7.30495506,1.6295046 Z" id="路径-4" fill="#9EA8C6"></path>
+                        </g>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>
